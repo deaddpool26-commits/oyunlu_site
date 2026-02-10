@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Oyunlu Site</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>🎮 Tıkla Kazan Oyunu</h1>
+    <p>Butona ne kadar çok tıklarsan, o kadar puan kazanırsın!</p>
+
+    <h2>Skor: <span id="score">0</span></h2>
+
+    <button onclick="arttir()">TIKLA</button>
+
+    <script>
+        let score = 0;
+
+        function arttir() {
+            score++;
+            document.getElementById("score").innerText = score;
+        }
+    </script>
+
+</body>
+</html>
